@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">MyPortfolio</div>
+    <nav class="navbar">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="menu-toggle" id="menu-toggle">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Hello, I'm <span>Vidhi</span></h1>
+      <h2>A Web & Frontend Developer</h2>
+      <p>I'm a BCA student and a beginner web developer.
+i am learning to create website using HTML, CSS and
+basic programming.</p>
+      <a href="#projects" class="btn">View My Work</a>
+    </div>
+    <div class="hero-image">
+      <img src="photo1.png" alt="Profile">
+    </div>
+  </section>
+
+  <section class="about reveal" id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-container">
+      <div class="about-text">
+        <p>
+          I am a motivated and enthusiastic web development student with an interest in creating simple and user-friendly web applications. I have basic knowledge of HTML, CSS, and JavaScript, and I enjoy learning new technologies related to web development. Through my academic projects and internship experience, I have gained practical understanding of front-end development and problem solving. I am eager to improve my skills and build effective web solutions in the future.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="skills reveal" id="skills">
+    <h2 class="section-title">My Skills</h2>
+    <div class="skills-container">
+      <div class="skill-card">HTML</div>
+      <div class="skill-card">CSS</div>
+      <div class="skill-card">JavaScript</div>
+      <div class="skill-card">GitHub</div>
+    
+    </div>
+  </section>
+
+  <section class="projects reveal" id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="projects-container">
+      <div class="project-card">
+        <h3>Website Design</h3>
+        <p>I design clean, modern, and visually appealing website layouts. The focus is on creating a professional look, proper color combinations, and easy navigation sp visitors can quickly find information.</p>
+      </div>
+      <div class="project-card">
+        <h3>Responsive Web Development</h3>
+        <p>I develop websites that automatically adjust to different screen sizes such as mobile phones, tablets, and desktops. This ensures a smooth and consistent user experience on all devices.</p>
+      </div>
+      <div class="project-card">
+        <h3>UI(User Interface) Development</h3>
+        <p>I create user-friendly interfaces including buttons, menus, forms, and page sections. The goal is to make the website simple to use, attractive, and easy to understand.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact reveal" id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <div class="contact-container">
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 My Portfolio | Designed by Vidhi</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
